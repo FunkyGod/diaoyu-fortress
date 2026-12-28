@@ -1,0 +1,29 @@
+{
+  "Idle": {
+    "frames": 90,
+    "seconds": 3.0,
+    "ankle_error_m": 9.424321830774485e-08,
+    "sole_min_m": -1.2353062572856288e-08,
+    "contact_error_m": 9.293854219549758e-08,
+    "sliding_m_per_frame": 1.519626234052415e-07,
+    "seam_error": 3.0371239826529795e-17
+  },
+  "Trot": {
+    "frames": 16,
+    "seconds": 0.5333333333333333,
+    "ankle_error_m": 1.2377834115800373e-07,
+    "sole_min_m": -3.489851962967805e-08,
+    "contact_error_m": 7.686018932417937e-08,
+    "sliding_m_per_frame": 1.2013700229374393e-07,
+    "seam_error": 3.0371239826529795e-17
+  },
+  "Attack": {
+    "frames": 27,
+    "seconds": 0.9,
+    "ankle_error_m": 8.024520884654677e-08,
+    "sole_min_m": -1.2353062572856288e-08,
+    "contact_error_m": 7.480010566496276e-08,
+    "sliding_m_per_frame": 1.3738191809196602e-07,
+    "seam_error": 3.0371239826529795e-17
+  }
+}

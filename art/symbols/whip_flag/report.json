@@ -1,0 +1,2604 @@
+{
+  "engine": "0.4.7",
+  "unit": "mm",
+  "scene": true,
+  "assets": [],
+  "observation": {
+    "ok": true,
+    "boolean_approximate": false,
+    "elapsed_ms": 43.48,
+    "parts": {
+      "cloth": {
+        "verts": 48,
+        "edges": 108,
+        "faces": 62,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 59140.71149511162,
+        "volume": 59140.71149511162,
+        "surface_area": 25519.094628692954,
+        "bbox_min": [
+          -47,
+          -2.5,
+          141
+        ],
+        "bbox_max": [
+          63,
+          2.5,
+          249
+        ],
+        "size": [
+          110,
+          5,
+          108
+        ],
+        "tags": {
+          "back": 1,
+          "bevel": 24,
+          "bevel_corner": 32,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "grip": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 4206.457892336498,
+        "volume": 4206.457892336498,
+        "surface_area": 1667.615219944659,
+        "bbox_min": [
+          -74.00527009451216,
+          -18,
+          33.53258335612106
+        ],
+        "bbox_max": [
+          -36.994729905487844,
+          -6,
+          68.46741664387895
+        ],
+        "size": [
+          37.01054018902431,
+          12,
+          34.93483328775789
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "jewel": {
+        "verts": 178,
+        "edges": 368,
+        "faces": 192,
+        "tris": 352,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2054.354924829287,
+        "volume": 2054.354924829287,
+        "surface_area": 787.1694369118926,
+        "bbox_min": [
+          -55,
+          -8,
+          257
+        ],
+        "bbox_max": [
+          -39,
+          8,
+          273
+        ],
+        "size": [
+          16,
+          16,
+          16
+        ],
+        "tags": {
+          "surface": 192
+        }
+      },
+      "link0": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682157,
+        "volume": 306.24564771682157,
+        "surface_area": 222.91230383674343,
+        "bbox_min": [
+          -48.3,
+          -16.08954302006916,
+          57.7
+        ],
+        "bbox_max": [
+          -39.7,
+          -7.9104569799308395,
+          66.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link1": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682157,
+        "volume": 306.24564771682157,
+        "surface_area": 222.91230383674355,
+        "bbox_min": [
+          -13.3,
+          -18.08954302006916,
+          85.7
+        ],
+        "bbox_max": [
+          -4.7,
+          -9.910456979930839,
+          94.3
+        ],
+        "size": [
+          8.600000000000001,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link10": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682174,
+        "volume": 306.24564771682174,
+        "surface_area": 222.91230383674352,
+        "bbox_min": [
+          39.7,
+          -19.08954302006916,
+          67.7
+        ],
+        "bbox_max": [
+          48.3,
+          -10.910456979930839,
+          76.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link2": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682174,
+        "volume": 306.24564771682174,
+        "surface_area": 222.91230383674355,
+        "bbox_min": [
+          21.7,
+          -17.08954302006916,
+          103.7
+        ],
+        "bbox_max": [
+          30.3,
+          -8.910456979930839,
+          112.3
+        ],
+        "size": [
+          8.600000000000001,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link3": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682174,
+        "volume": 306.24564771682174,
+        "surface_area": 222.91230383674352,
+        "bbox_min": [
+          48.7,
+          -18.08954302006916,
+          100.7
+        ],
+        "bbox_max": [
+          57.3,
+          -9.910456979930839,
+          109.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link4": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682174,
+        "volume": 306.24564771682174,
+        "surface_area": 222.91230383674332,
+        "bbox_min": [
+          65.7,
+          -16.08954302006916,
+          83.7
+        ],
+        "bbox_max": [
+          74.3,
+          -7.9104569799308395,
+          92.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link5": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.2456477168217,
+        "volume": 306.2456477168217,
+        "surface_area": 222.91230383674326,
+        "bbox_min": [
+          66.7,
+          -17.08954302006916,
+          57.7
+        ],
+        "bbox_max": [
+          75.3,
+          -8.910456979930839,
+          66.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link6": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.2456477168212,
+        "volume": 306.2456477168212,
+        "surface_area": 222.91230383674315,
+        "bbox_min": [
+          53.7,
+          -17.08954302006916,
+          42.7
+        ],
+        "bbox_max": [
+          62.3,
+          -8.910456979930839,
+          51.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link7": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.2456477168212,
+        "volume": 306.2456477168212,
+        "surface_area": 222.91230383674315,
+        "bbox_min": [
+          33.7,
+          -18.08954302006916,
+          42.7
+        ],
+        "bbox_max": [
+          42.3,
+          -9.910456979930839,
+          51.3
+        ],
+        "size": [
+          8.599999999999994,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link8": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.2456477168211,
+        "volume": 306.2456477168211,
+        "surface_area": 222.9123038367432,
+        "bbox_min": [
+          24.7,
+          -19.08954302006916,
+          53.7
+        ],
+        "bbox_max": [
+          33.3,
+          -10.910456979930839,
+          62.3
+        ],
+        "size": [
+          8.599999999999998,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "link9": {
+        "verts": 112,
+        "edges": 230,
+        "faces": 120,
+        "tris": 220,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 306.24564771682174,
+        "volume": 306.24564771682174,
+        "surface_area": 222.91230383674352,
+        "bbox_min": [
+          29.7,
+          -19.08954302006916,
+          65.7
+        ],
+        "bbox_max": [
+          38.3,
+          -10.910456979930839,
+          74.3
+        ],
+        "size": [
+          8.599999999999998,
+          8.179086040138323,
+          8.599999999999994
+        ],
+        "tags": {
+          "surface": 120
+        }
+      },
+      "panel": {
+        "verts": 48,
+        "edges": 108,
+        "faces": 62,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 30062.971379741328,
+        "volume": 30062.971379741328,
+        "surface_area": 21020.75886525397,
+        "bbox_min": [
+          -43.5,
+          -3.5,
+          145
+        ],
+        "bbox_max": [
+          57.5,
+          -0.5,
+          245
+        ],
+        "size": [
+          101,
+          3,
+          100
+        ],
+        "tags": {
+          "back": 1,
+          "bevel": 24,
+          "bevel_corner": 32,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "plinth": {
+        "verts": 48,
+        "edges": 108,
+        "faces": 62,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 201327.17506313274,
+        "volume": 201327.17506313274,
+        "surface_area": 31317.97491978397,
+        "bbox_min": [
+          -79.5,
+          -41,
+          0
+        ],
+        "bbox_max": [
+          79.5,
+          41,
+          16
+        ],
+        "size": [
+          159,
+          82,
+          16
+        ],
+        "tags": {
+          "back": 1,
+          "bevel": 24,
+          "bevel_corner": 32,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "pommel": {
+        "verts": 156,
+        "edges": 322,
+        "faces": 168,
+        "tris": 308,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1365.3418528398136,
+        "volume": 1365.3418528398136,
+        "surface_area": 600.3105346184017,
+        "bbox_min": [
+          -77,
+          -18.82449538527277,
+          31
+        ],
+        "bbox_max": [
+          -63,
+          -5.1755046147272346,
+          45
+        ],
+        "size": [
+          14,
+          13.648990770545534,
+          14
+        ],
+        "tags": {
+          "surface": 168
+        }
+      },
+      "rings": {
+        "verts": 120,
+        "edges": 180,
+        "faces": 70,
+        "tris": 220,
+        "euler": 10,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 5,
+        "signed_volume": 3240.000000000002,
+        "volume": 3240.000000000002,
+        "surface_area": 2198.098274842892,
+        "bbox_min": [
+          -53,
+          -6,
+          49
+        ],
+        "bbox_max": [
+          -41,
+          6,
+          272
+        ],
+        "size": [
+          12,
+          12,
+          223
+        ],
+        "tags": {
+          "bottom": 5,
+          "side": 60,
+          "top": 5
+        }
+      },
+      "shaft": {
+        "verts": 32,
+        "edges": 48,
+        "faces": 18,
+        "tris": 60,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 11070.266331457315,
+        "volume": 11070.266331457315,
+        "surface_area": 5741.539793968021,
+        "bbox_min": [
+          -51,
+          -4,
+          53
+        ],
+        "bbox_max": [
+          -43,
+          4,
+          279
+        ],
+        "size": [
+          8,
+          8,
+          226
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 16,
+          "top": 1
+        }
+      },
+      "socket": {
+        "verts": 16,
+        "edges": 24,
+        "faces": 10,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 19980.009209207088,
+        "volume": 19980.009209207088,
+        "surface_area": 4339.276778561455,
+        "bbox_min": [
+          -68,
+          -21,
+          31
+        ],
+        "bbox_max": [
+          -26,
+          21,
+          55
+        ],
+        "size": [
+          42,
+          42,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 8,
+          "top": 1
+        }
+      },
+      "spear": {
+        "verts": 12,
+        "edges": 18,
+        "faces": 8,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2992.0484880429335,
+        "volume": 2992.0484880429335,
+        "surface_area": 1305.8012542992758,
+        "bbox_min": [
+          -58,
+          -9.526279441628825,
+          270.5
+        ],
+        "bbox_max": [
+          -36,
+          9.526279441628827,
+          297.5
+        ],
+        "size": [
+          22,
+          19.052558883257653,
+          27
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 6,
+          "top": 1
+        }
+      },
+      "stitch144": {
+        "verts": 8,
+        "edges": 12,
+        "faces": 6,
+        "tris": 12,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2420,
+        "volume": 2420,
+        "surface_area": 2134,
+        "bbox_min": [
+          -47,
+          -3.75,
+          142
+        ],
+        "bbox_max": [
+          63,
+          1.75,
+          146
+        ],
+        "size": [
+          110,
+          5.5,
+          4
+        ],
+        "tags": {
+          "back": 1,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "stitch246": {
+        "verts": 8,
+        "edges": 12,
+        "faces": 6,
+        "tris": 12,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2420,
+        "volume": 2420,
+        "surface_area": 2134,
+        "bbox_min": [
+          -47,
+          -3.75,
+          244
+        ],
+        "bbox_max": [
+          63,
+          1.75,
+          248
+        ],
+        "size": [
+          110,
+          5.5,
+          4
+        ],
+        "tags": {
+          "back": 1,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "stroke1907": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1818.2934950400002,
+        "volume": 1818.2934950400002,
+        "surface_area": 1342.1266654989793,
+        "bbox_min": [
+          -28.64,
+          -6.916,
+          220.434
+        ],
+        "bbox_max": [
+          42.64,
+          -1.084,
+          226.266
+        ],
+        "size": [
+          71.28,
+          5.832000000000001,
+          5.831999999999994
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke2040": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 351.2612433599995,
+        "volume": 351.2612433599995,
+        "surface_area": 300.43699056230247,
+        "bbox_min": [
+          -9.686,
+          -6.916,
+          217.68
+        ],
+        "bbox_max": [
+          -3.8539999999999996,
+          -1.084,
+          231.45
+        ],
+        "size": [
+          5.832000000000001,
+          5.832000000000001,
+          13.769999999999982
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke2172": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 351.2612433599996,
+        "volume": 351.2612433599996,
+        "surface_area": 300.43699056230247,
+        "bbox_min": [
+          17.854,
+          -6.916,
+          217.68
+        ],
+        "bbox_max": [
+          23.686,
+          -1.084,
+          231.45
+        ],
+        "size": [
+          5.832000000000001,
+          5.832000000000001,
+          13.769999999999982
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke2304": {
+        "verts": 48,
+        "edges": 84,
+        "faces": 38,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1983.5929036800005,
+        "volume": 1983.5929036800005,
+        "surface_area": 1459.5001499988864,
+        "bbox_min": [
+          -27.506,
+          -6.916,
+          203.91
+        ],
+        "bbox_max": [
+          41.506,
+          -1.084,
+          214.926
+        ],
+        "size": [
+          69.012,
+          5.832000000000001,
+          11.015999999999991
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 36
+        }
+      },
+      "stroke2474": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 867.8218953600002,
+        "volume": 867.8218953600002,
+        "surface_area": 667.2291296245129,
+        "bbox_min": [
+          -9.2,
+          -6.916,
+          200.994
+        ],
+        "bbox_max": [
+          24.82,
+          -1.084,
+          206.826
+        ],
+        "size": [
+          34.019999999999996,
+          5.832000000000001,
+          5.831999999999994
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke2605": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1570.3443820800005,
+        "volume": 1570.3443820800005,
+        "surface_area": 1166.0664387491188,
+        "bbox_min": [
+          -23.78,
+          -6.916,
+          192.894
+        ],
+        "bbox_max": [
+          37.78,
+          -1.084,
+          198.726
+        ],
+        "size": [
+          61.56,
+          5.832000000000001,
+          5.831999999999994
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke2738": {
+        "verts": 36,
+        "edges": 60,
+        "faces": 26,
+        "tris": 68,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 795.8101371443257,
+        "volume": 795.8101371443257,
+        "surface_area": 616.0960308658453,
+        "bbox_min": [
+          -22.092102460699444,
+          -6.916,
+          180.84001064934213
+        ],
+        "bbox_max": [
+          8.545476909049272,
+          -1.084,
+          198.28276305447883
+        ],
+        "size": [
+          30.637579369748714,
+          5.832000000000001,
+          17.4427524051367
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 24
+        }
+      },
+      "stroke2885": {
+        "verts": 60,
+        "edges": 108,
+        "faces": 50,
+        "tris": 116,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1227.6988879018165,
+        "volume": 1227.6988879018165,
+        "surface_area": 922.7655344641283,
+        "bbox_min": [
+          -5.373646990747886,
+          -6.916,
+          156.3298190234806
+        ],
+        "bbox_max": [
+          13.254597409810751,
+          -1.084,
+          193.09954147282536
+        ],
+        "size": [
+          18.628244400558636,
+          5.832000000000001,
+          36.769722449344755
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 48
+        }
+      },
+      "stroke3068": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 619.1836518007352,
+        "volume": 619.1836518007352,
+        "surface_area": 490.6795746890481,
+        "bbox_min": [
+          -21.805006344341777,
+          -6.916,
+          170.50267913098247
+        ],
+        "bbox_max": [
+          2.5950063443417766,
+          -1.084,
+          186.28732086901752
+        ],
+        "size": [
+          24.400012688683553,
+          5.832000000000001,
+          15.784641738035049
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke3200": {
+        "verts": 24,
+        "edges": 36,
+        "faces": 14,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 879.0642133745115,
+        "volume": 879.0642133745115,
+        "surface_area": 675.2119170408496,
+        "bbox_min": [
+          -25.755191086218616,
+          -6.916,
+          159.11691456691022
+        ],
+        "bbox_max": [
+          8.165191086218615,
+          -1.084,
+          178.23308543308977
+        ],
+        "size": [
+          33.92038217243723,
+          5.832000000000001,
+          19.116170866179544
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 12
+        }
+      },
+      "stroke3329": {
+        "verts": 36,
+        "edges": 60,
+        "faces": 26,
+        "tris": 68,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1221.303918477032,
+        "volume": 1221.303918477032,
+        "surface_area": 918.2246843132848,
+        "bbox_min": [
+          7.410248975373522,
+          -6.916,
+          161.03715319796115
+        ],
+        "bbox_max": [
+          37.04489057288489,
+          -1.084,
+          192.6193731677418
+        ],
+        "size": [
+          29.63464159751137,
+          5.832000000000001,
+          31.582219969780652
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 24
+        }
+      },
+      "tongue0": {
+        "verts": 6,
+        "edges": 9,
+        "faces": 5,
+        "tris": 8,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 960,
+        "volume": 960,
+        "surface_area": 768,
+        "bbox_min": [
+          -45,
+          -2.0000000000000013,
+          119
+        ],
+        "bbox_max": [
+          -25,
+          2,
+          143
+        ],
+        "size": [
+          20,
+          4.000000000000002,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 3,
+          "top": 1
+        }
+      },
+      "tongue1": {
+        "verts": 6,
+        "edges": 9,
+        "faces": 5,
+        "tris": 8,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 960,
+        "volume": 960,
+        "surface_area": 768,
+        "bbox_min": [
+          -23.5,
+          -2.0000000000000013,
+          119
+        ],
+        "bbox_max": [
+          -3.5,
+          2,
+          143
+        ],
+        "size": [
+          20,
+          4.000000000000002,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 3,
+          "top": 1
+        }
+      },
+      "tongue2": {
+        "verts": 6,
+        "edges": 9,
+        "faces": 5,
+        "tris": 8,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 960,
+        "volume": 960,
+        "surface_area": 768,
+        "bbox_min": [
+          -2,
+          -2.0000000000000013,
+          119
+        ],
+        "bbox_max": [
+          18,
+          2,
+          143
+        ],
+        "size": [
+          20,
+          4.000000000000002,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 3,
+          "top": 1
+        }
+      },
+      "tongue3": {
+        "verts": 6,
+        "edges": 9,
+        "faces": 5,
+        "tris": 8,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 960,
+        "volume": 960,
+        "surface_area": 768,
+        "bbox_min": [
+          19.5,
+          -2.0000000000000013,
+          119
+        ],
+        "bbox_max": [
+          39.5,
+          2,
+          143
+        ],
+        "size": [
+          20,
+          4.000000000000002,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 3,
+          "top": 1
+        }
+      },
+      "tongue4": {
+        "verts": 6,
+        "edges": 9,
+        "faces": 5,
+        "tris": 8,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 960,
+        "volume": 960,
+        "surface_area": 768,
+        "bbox_min": [
+          41,
+          -2.0000000000000013,
+          119
+        ],
+        "bbox_max": [
+          61,
+          2,
+          143
+        ],
+        "size": [
+          20,
+          4.000000000000002,
+          24
+        ],
+        "tags": {
+          "bottom": 1,
+          "side": 3,
+          "top": 1
+        }
+      },
+      "top": {
+        "verts": 48,
+        "edges": 108,
+        "faces": 62,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 118862.62466866581,
+        "volume": 118862.62466866581,
+        "surface_area": 22713.520714397077,
+        "bbox_min": [
+          -68.5,
+          -34,
+          18.5
+        ],
+        "bbox_max": [
+          68.5,
+          34,
+          31.5
+        ],
+        "size": [
+          137,
+          68,
+          13
+        ],
+        "tags": {
+          "back": 1,
+          "bevel": 24,
+          "bevel_corner": 32,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "welt": {
+        "verts": 48,
+        "edges": 108,
+        "faces": 62,
+        "tris": 92,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 71047.42125711932,
+        "volume": 71047.42125711932,
+        "surface_area": 22759.30367157882,
+        "bbox_min": [
+          -71.5,
+          -36,
+          12.5
+        ],
+        "bbox_max": [
+          71.5,
+          36,
+          19.5
+        ],
+        "size": [
+          143,
+          72,
+          7
+        ],
+        "tags": {
+          "back": 1,
+          "bevel": 24,
+          "bevel_corner": 32,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "whip": {
+        "verts": 132,
+        "edges": 252,
+        "faces": 122,
+        "tris": 260,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 10349.340131326053,
+        "volume": 10349.340131326053,
+        "surface_area": 5725.811221538955,
+        "bbox_min": [
+          -46.37384118070681,
+          -18.77758235188262,
+          43.20017578246689
+        ],
+        "bbox_max": [
+          74.85340927007361,
+          -8.196587920221951,
+          111.90323376326039
+        ],
+        "size": [
+          121.22725045078042,
+          10.58099443166067,
+          68.70305798079349
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "tube": 120
+        }
+      }
+    },
+    "diff": "+cloth (vol=59140.711); +grip (vol=4206.458); +jewel (vol=2054.355); +link0 (vol=306.246); +link1 (vol=306.246); +link10 (vol=306.246); +link2 (vol=306.246); +link3 (vol=306.246); +link4 (vol=306.246); +link5 (vol=306.246); +link6 (vol=306.246); +link7 (vol=306.246); +link8 (vol=306.246); +link9 (vol=306.246); +panel (vol=30062.971); +plinth (vol=201327.175); +pommel (vol=1365.342); +rings (vol=3240.000); +shaft (vol=11070.266); +socket (vol=19980.009); +spear (vol=2992.048); +stitch144 (vol=2420.000); +stitch246 (vol=2420.000); +stroke1907 (vol=1818.293); +stroke2040 (vol=351.261); +stroke2172 (vol=351.261); +stroke2304 (vol=1983.593); +stroke2474 (vol=867.822); +stroke2605 (vol=1570.344); +stroke2738 (vol=795.810); +stroke2885 (vol=1227.699); +stroke3068 (vol=619.184); +stroke3200 (vol=879.064); +stroke3329 (vol=1221.304); +tongue0 (vol=960.000); +tongue1 (vol=960.000); +tongue2 (vol=960.000); +tongue3 (vol=960.000); +tongue4 (vol=960.000); +top (vol=118862.625); +welt (vol=71047.421); +whip (vol=10349.340)",
+    "warnings": [],
+    "text": "OK [43.48ms] parts=42 unit=cm\n- cloth: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=59140.711 bbox=[-47.00,-2.50,141.00]..[63.00,2.50,249.00] size=[110.00,5.00,108.00]\n  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)\n- grip: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=4206.458 bbox=[-74.01,-18.00,33.53]..[-36.99,-6.00,68.47] size=[37.01,12.00,34.93]\n  tags: cap_end(1) cap_start(1) tube(12)\n- jewel: V=178 F=192 WT=ok NM=0 B=0 g=0 vol=2054.355 bbox=[-55.00,-8.00,257.00]..[-39.00,8.00,273.00] size=[16.00,16.00,16.00]\n  tags: surface(192)\n- link0: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[-48.30,-16.09,57.70]..[-39.70,-7.91,66.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link1: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[-13.30,-18.09,85.70]..[-4.70,-9.91,94.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link10: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[39.70,-19.09,67.70]..[48.30,-10.91,76.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link2: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[21.70,-17.09,103.70]..[30.30,-8.91,112.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link3: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[48.70,-18.09,100.70]..[57.30,-9.91,109.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link4: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[65.70,-16.09,83.70]..[74.30,-7.91,92.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link5: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[66.70,-17.09,57.70]..[75.30,-8.91,66.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link6: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[53.70,-17.09,42.70]..[62.30,-8.91,51.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link7: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[33.70,-18.09,42.70]..[42.30,-9.91,51.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link8: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[24.70,-19.09,53.70]..[33.30,-10.91,62.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- link9: V=112 F=120 WT=ok NM=0 B=0 g=0 vol=306.246 bbox=[29.70,-19.09,65.70]..[38.30,-10.91,74.30] size=[8.60,8.18,8.60]\n  tags: surface(120)\n- panel: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=30062.971 bbox=[-43.50,-3.50,145.00]..[57.50,-0.50,245.00] size=[101.00,3.00,100.00]\n  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)\n- plinth: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=201327.175 bbox=[-79.50,-41.00,0.00]..[79.50,41.00,16.00] size=[159.00,82.00,16.00]\n  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)\n- pommel: V=156 F=168 WT=ok NM=0 B=0 g=0 vol=1365.342 bbox=[-77.00,-18.82,31.00]..[-63.00,-5.18,45.00] size=[14.00,13.65,14.00]\n  tags: surface(168)\n- rings: V=120 F=70 WT=ok NM=0 B=0 g=0 vol=3240.000 bbox=[-53.00,-6.00,49.00]..[-41.00,6.00,272.00] size=[12.00,12.00,223.00]\n  tags: bottom(5) side(60) top(5)\n- shaft: V=32 F=18 WT=ok NM=0 B=0 g=0 vol=11070.266 bbox=[-51.00,-4.00,53.00]..[-43.00,4.00,279.00] size=[8.00,8.00,226.00]\n  tags: bottom(1) side(16) top(1)\n- socket: V=16 F=10 WT=ok NM=0 B=0 g=0 vol=19980.009 bbox=[-68.00,-21.00,31.00]..[-26.00,21.00,55.00] size=[42.00,42.00,24.00]\n  tags: bottom(1) side(8) top(1)\n- spear: V=12 F=8 WT=ok NM=0 B=0 g=0 vol=2992.048 bbox=[-58.00,-9.53,270.50]..[-36.00,9.53,297.50] size=[22.00,19.05,27.00]\n  tags: bottom(1) side(6) top(1)\n- stitch144: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2420.000 bbox=[-47.00,-3.75,142.00]..[63.00,1.75,146.00] size=[110.00,5.50,4.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- stitch246: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=2420.000 bbox=[-47.00,-3.75,244.00]..[63.00,1.75,248.00] size=[110.00,5.50,4.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- stroke1907: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=1818.293 bbox=[-28.64,-6.92,220.43]..[42.64,-1.08,226.27] size=[71.28,5.83,5.83]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke2040: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=351.261 bbox=[-9.69,-6.92,217.68]..[-3.85,-1.08,231.45] size=[5.83,5.83,13.77]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke2172: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=351.261 bbox=[17.85,-6.92,217.68]..[23.69,-1.08,231.45] size=[5.83,5.83,13.77]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke2304: V=48 F=38 WT=ok NM=0 B=0 g=0 vol=1983.593 bbox=[-27.51,-6.92,203.91]..[41.51,-1.08,214.93] size=[69.01,5.83,11.02]\n  tags: cap_end(1) cap_start(1) tube(36)\n- stroke2474: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=867.822 bbox=[-9.20,-6.92,200.99]..[24.82,-1.08,206.83] size=[34.02,5.83,5.83]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke2605: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=1570.344 bbox=[-23.78,-6.92,192.89]..[37.78,-1.08,198.73] size=[61.56,5.83,5.83]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke2738: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=795.810 bbox=[-22.09,-6.92,180.84]..[8.55,-1.08,198.28] size=[30.64,5.83,17.44]\n  tags: cap_end(1) cap_start(1) tube(24)\n- stroke2885: V=60 F=50 WT=ok NM=0 B=0 g=0 vol=1227.699 bbox=[-5.37,-6.92,156.33]..[13.25,-1.08,193.10] size=[18.63,5.83,36.77]\n  tags: cap_end(1) cap_start(1) tube(48)\n- stroke3068: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=619.184 bbox=[-21.81,-6.92,170.50]..[2.60,-1.08,186.29] size=[24.40,5.83,15.78]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke3200: V=24 F=14 WT=ok NM=0 B=0 g=0 vol=879.064 bbox=[-25.76,-6.92,159.12]..[8.17,-1.08,178.23] size=[33.92,5.83,19.12]\n  tags: cap_end(1) cap_start(1) tube(12)\n- stroke3329: V=36 F=26 WT=ok NM=0 B=0 g=0 vol=1221.304 bbox=[7.41,-6.92,161.04]..[37.04,-1.08,192.62] size=[29.63,5.83,31.58]\n  tags: cap_end(1) cap_start(1) tube(24)\n- tongue0: V=6 F=5 WT=ok NM=0 B=0 g=0 vol=960.000 bbox=[-45.00,-2.00,119.00]..[-25.00,2.00,143.00] size=[20.00,4.00,24.00]\n  tags: bottom(1) side(3) top(1)\n- tongue1: V=6 F=5 WT=ok NM=0 B=0 g=0 vol=960.000 bbox=[-23.50,-2.00,119.00]..[-3.50,2.00,143.00] size=[20.00,4.00,24.00]\n  tags: bottom(1) side(3) top(1)\n- tongue2: V=6 F=5 WT=ok NM=0 B=0 g=0 vol=960.000 bbox=[-2.00,-2.00,119.00]..[18.00,2.00,143.00] size=[20.00,4.00,24.00]\n  tags: bottom(1) side(3) top(1)\n- tongue3: V=6 F=5 WT=ok NM=0 B=0 g=0 vol=960.000 bbox=[19.50,-2.00,119.00]..[39.50,2.00,143.00] size=[20.00,4.00,24.00]\n  tags: bottom(1) side(3) top(1)\n- tongue4: V=6 F=5 WT=ok NM=0 B=0 g=0 vol=960.000 bbox=[41.00,-2.00,119.00]..[61.00,2.00,143.00] size=[20.00,4.00,24.00]\n  tags: bottom(1) side(3) top(1)\n- top: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=118862.625 bbox=[-68.50,-34.00,18.50]..[68.50,34.00,31.50] size=[137.00,68.00,13.00]\n  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)\n- welt: V=48 F=62 WT=ok NM=0 B=0 g=0 vol=71047.421 bbox=[-71.50,-36.00,12.50]..[71.50,36.00,19.50] size=[143.00,72.00,7.00]\n  tags: back(1) bevel(24) bevel_corner(32) bottom(1) front(1) left(1) right(1) top(1)\n- whip: V=132 F=122 WT=ok NM=0 B=0 g=0 vol=10349.340 bbox=[-46.37,-18.78,43.20]..[74.85,-8.20,111.90] size=[121.23,10.58,68.70]\n  tags: cap_end(1) cap_start(1) tube(120)\ndiff: +cloth (vol=59140.711); +grip (vol=4206.458); +jewel (vol=2054.355); +link0 (vol=306.246); +link1 (vol=306.246); +link10 (vol=306.246); +link2 (vol=306.246); +link3 (vol=306.246); +link4 (vol=306.246); +link5 (vol=306.246); +link6 (vol=306.246); +link7 (vol=306.246); +link8 (vol=306.246); +link9 (vol=306.246); +panel (vol=30062.971); +plinth (vol=201327.175); +pommel (vol=1365.342); +rings (vol=3240.000); +shaft (vol=11070.266); +socket (vol=19980.009); +spear (vol=2992.048); +stitch144 (vol=2420.000); +stitch246 (vol=2420.000); +stroke1907 (vol=1818.293); +stroke2040 (vol=351.261); +stroke2172 (vol=351.261); +stroke2304 (vol=1983.593); +stroke2474 (vol=867.822); +stroke2605 (vol=1570.344); +stroke2738 (vol=795.810); +stroke2885 (vol=1227.699); +stroke3068 (vol=619.184); +stroke3200 (vol=879.064); +stroke3329 (vol=1221.304); +tongue0 (vol=960.000); +tongue1 (vol=960.000); +tongue2 (vol=960.000); +tongue3 (vol=960.000); +tongue4 (vol=960.000); +top (vol=118862.625); +welt (vol=71047.421); +whip (vol=10349.340)"
+  },
+  "lint": {
+    "clean": false,
+    "contacts": [
+      {
+        "a": "cloth",
+        "b": "panel",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "rings",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "shaft",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stitch144",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stitch246",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke1907",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2040",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2172",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2304",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2474",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2605",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2738",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke2885",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke3068",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke3200",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "stroke3329",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "tongue0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "tongue1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "tongue2",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "tongue3",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "cloth",
+        "b": "tongue4",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "grip",
+        "b": "link0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "grip",
+        "b": "pommel",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "grip",
+        "b": "socket",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "grip",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jewel",
+        "b": "rings",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jewel",
+        "b": "shaft",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "jewel",
+        "b": "spear",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link0",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link1",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link10",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link2",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link3",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link4",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link5",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link6",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link7",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link8",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "link9",
+        "b": "whip",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "shaft",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stitch144",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stitch246",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke1907",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2040",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2172",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2304",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2474",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2605",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2738",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke2885",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke3068",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke3200",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "panel",
+        "b": "stroke3329",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "plinth",
+        "b": "welt",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "rings",
+        "b": "shaft",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "rings",
+        "b": "socket",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "rings",
+        "b": "spear",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "rings",
+        "b": "stitch246",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "shaft",
+        "b": "socket",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "shaft",
+        "b": "spear",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "shaft",
+        "b": "stitch144",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "shaft",
+        "b": "stitch246",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "shaft",
+        "b": "tongue0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "socket",
+        "b": "top",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stitch144",
+        "b": "tongue0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stitch144",
+        "b": "tongue1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stitch144",
+        "b": "tongue2",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stitch144",
+        "b": "tongue3",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stitch144",
+        "b": "tongue4",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke1907",
+        "b": "stroke2040",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke1907",
+        "b": "stroke2172",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2605",
+        "b": "stroke2738",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2605",
+        "b": "stroke2885",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2738",
+        "b": "stroke2885",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2885",
+        "b": "stroke3068",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2885",
+        "b": "stroke3200",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "stroke2885",
+        "b": "stroke3329",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "top",
+        "b": "welt",
+        "kind": "Intersecting",
+        "min_distance": 0
+      }
+    ],
+    "critique": "lint[WARN|PART_INTERSECTION]: cloth<->panel: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->rings: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke1907: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2304: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2474: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2605: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->tongue1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->tongue2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->tongue3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: cloth<->tongue4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: grip<->link0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: grip<->pommel: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: grip<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: grip<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jewel<->rings: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jewel<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: jewel<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link0<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link1<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link10<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link2<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link3<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link4<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link5<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link6<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link7<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link8<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: link9<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke1907: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2304: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2474: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2605: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: panel<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: plinth<->welt: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: rings<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: rings<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: rings<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: rings<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: shaft<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: shaft<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: shaft<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: shaft<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: shaft<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: socket<->top: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stitch144<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stitch144<->tongue1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stitch144<->tongue2: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stitch144<->tongue3: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stitch144<->tongue4: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke1907<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke1907<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2605<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2605<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2738<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2885<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2885<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: stroke2885<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: top<->welt: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "findings": [
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->panel",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->rings",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->shaft",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stitch144",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stitch246",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke1907",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2040",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2172",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2304",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2474",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2605",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2738",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke2885",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke3068",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke3200",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->stroke3329",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->tongue0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->tongue1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->tongue2",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->tongue3",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "cloth<->tongue4",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "grip<->link0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "grip<->pommel",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "grip<->socket",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "grip<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jewel<->rings",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jewel<->shaft",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "jewel<->spear",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link0<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link1<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link10<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link2<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link3<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link4<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link5<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link6<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link7<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link8<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "link9<->whip",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->shaft",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stitch144",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stitch246",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke1907",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2040",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2172",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2304",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2474",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2605",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2738",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke2885",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke3068",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke3200",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "panel<->stroke3329",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "plinth<->welt",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "rings<->shaft",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "rings<->socket",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "rings<->spear",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "rings<->stitch246",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "shaft<->socket",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "shaft<->spear",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "shaft<->stitch144",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "shaft<->stitch246",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "shaft<->tongue0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "socket<->top",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stitch144<->tongue0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stitch144<->tongue1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stitch144<->tongue2",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stitch144<->tongue3",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stitch144<->tongue4",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke1907<->stroke2040",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke1907<->stroke2172",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2605<->stroke2738",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2605<->stroke2885",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2738<->stroke2885",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2885<->stroke3068",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2885<->stroke3200",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "stroke2885<->stroke3329",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "top<->welt",
+        "severity": "warn"
+      }
+    ],
+    "text": "LINT: 78 finding(s)\n- [WARN|PART_INTERSECTION] cloth<->panel: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->rings: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke1907: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2304: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2474: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2605: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->tongue1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->tongue2: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->tongue3: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] cloth<->tongue4: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] grip<->link0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] grip<->pommel: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] grip<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] grip<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jewel<->rings: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jewel<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] jewel<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link0<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link1<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link10<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link2<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link3<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link4<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link5<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link6<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link7<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link8<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] link9<->whip: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke1907: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2304: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2474: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2605: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] panel<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] plinth<->welt: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] rings<->shaft: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] rings<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] rings<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] rings<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] shaft<->socket: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] shaft<->spear: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] shaft<->stitch144: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] shaft<->stitch246: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] shaft<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] socket<->top: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stitch144<->tongue0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stitch144<->tongue1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stitch144<->tongue2: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stitch144<->tongue3: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stitch144<->tongue4: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke1907<->stroke2040: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke1907<->stroke2172: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2605<->stroke2738: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2605<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2738<->stroke2885: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2885<->stroke3068: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2885<->stroke3200: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] stroke2885<->stroke3329: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] top<->welt: parts volumetrically interpenetrate (add clearance or boolean-union)\ncontacts: cloth<->panel=INTERSECTING, cloth<->rings=INTERSECTING, cloth<->shaft=INTERSECTING, cloth<->stitch144=INTERSECTING, cloth<->stitch246=INTERSECTING, cloth<->stroke1907=INTERSECTING, cloth<->stroke2040=INTERSECTING, cloth<->stroke2172=INTERSECTING, cloth<->stroke2304=INTERSECTING, cloth<->stroke2474=INTERSECTING, cloth<->stroke2605=INTERSECTING, cloth<->stroke2738=INTERSECTING, cloth<->stroke2885=INTERSECTING, cloth<->stroke3068=INTERSECTING, cloth<->stroke3200=INTERSECTING, cloth<->stroke3329=INTERSECTING, cloth<->tongue0=INTERSECTING, cloth<->tongue1=INTERSECTING, cloth<->tongue2=INTERSECTING, cloth<->tongue3=INTERSECTING, cloth<->tongue4=INTERSECTING, grip<->link0=INTERSECTING, grip<->pommel=INTERSECTING, grip<->socket=INTERSECTING, grip<->whip=INTERSECTING, jewel<->rings=INTERSECTING, jewel<->shaft=INTERSECTING, jewel<->spear=INTERSECTING, link0<->whip=INTERSECTING, link1<->whip=INTERSECTING, link10<->whip=INTERSECTING, link2<->whip=INTERSECTING, link3<->whip=INTERSECTING, link4<->whip=INTERSECTING, link5<->whip=INTERSECTING, link6<->whip=INTERSECTING, link7<->whip=INTERSECTING, link8<->whip=INTERSECTING, link9<->whip=INTERSECTING, panel<->shaft=INTERSECTING, panel<->stitch144=INTERSECTING, panel<->stitch246=INTERSECTING, panel<->stroke1907=INTERSECTING, panel<->stroke2040=INTERSECTING, panel<->stroke2172=INTERSECTING, panel<->stroke2304=INTERSECTING, panel<->stroke2474=INTERSECTING, panel<->stroke2605=INTERSECTING, panel<->stroke2738=INTERSECTING, panel<->stroke2885=INTERSECTING, panel<->stroke3068=INTERSECTING, panel<->stroke3200=INTERSECTING, panel<->stroke3329=INTERSECTING, plinth<->welt=INTERSECTING, rings<->shaft=INTERSECTING, rings<->socket=INTERSECTING, rings<->spear=INTERSECTING, rings<->stitch246=INTERSECTING, shaft<->socket=INTERSECTING, shaft<->spear=INTERSECTING, shaft<->stitch144=INTERSECTING, shaft<->stitch246=INTERSECTING, shaft<->tongue0=INTERSECTING, socket<->top=INTERSECTING, stitch144<->tongue0=INTERSECTING, stitch144<->tongue1=INTERSECTING, stitch144<->tongue2=INTERSECTING, stitch144<->tongue3=INTERSECTING, stitch144<->tongue4=INTERSECTING, stroke1907<->stroke2040=INTERSECTING, stroke1907<->stroke2172=INTERSECTING, stroke2605<->stroke2738=INTERSECTING, stroke2605<->stroke2885=INTERSECTING, stroke2738<->stroke2885=INTERSECTING, stroke2885<->stroke3068=INTERSECTING, stroke2885<->stroke3200=INTERSECTING, stroke2885<->stroke3329=INTERSECTING, top<->welt=INTERSECTING"
+  }
+}

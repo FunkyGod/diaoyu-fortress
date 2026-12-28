@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "backgrounds": {
+    "battle": "assets/art/battle_bg.jpg",
+    "menu": "assets/art/keyart/menu_bg.jpg",
+    "victory": "assets/art/keyart/victory_bg.jpg",
+    "defeat": "assets/art/keyart/defeat_bg.jpg"
+  },
+  "sprites": {
+    "unit_crossbow": "assets/art/sprites/unit_crossbow.webp",
+    "unit_catapult": "assets/art/sprites/unit_catapult.webp",
+    "unit_fire": "assets/art/sprites/unit_fire.webp",
+    "unit_heavy": "assets/art/sprites/unit_heavy.webp",
+    "unit_drummer": "assets/art/sprites/unit_drummer.webp",
+    "enemy_light": "assets/art/sprites/enemy_light.webp",
+    "enemy_shield": "assets/art/sprites/enemy_shield.webp",
+    "enemy_archer": "assets/art/sprites/enemy_archer.webp",
+    "enemy_ram": "assets/art/sprites/enemy_ram.webp",
+    "enemy_shaman": "assets/art/sprites/enemy_shaman.webp",
+    "enemy_elite": "assets/art/sprites/enemy_elite.webp",
+    "enemy_boss": "assets/art/sprites/enemy_boss.webp"
+  },
+  "portraits": {
+    "unit_crossbow": "assets/art/portraits/unit_crossbow.webp",
+    "unit_catapult": "assets/art/portraits/unit_catapult.webp",
+    "unit_fire": "assets/art/portraits/unit_fire.webp",
+    "unit_heavy": "assets/art/portraits/unit_heavy.webp",
+    "unit_drummer": "assets/art/portraits/unit_drummer.webp",
+    "enemy_light": "assets/art/portraits/enemy_light.webp",
+    "enemy_shield": "assets/art/portraits/enemy_shield.webp",
+    "enemy_archer": "assets/art/portraits/enemy_archer.webp",
+    "enemy_ram": "assets/art/portraits/enemy_ram.webp",
+    "enemy_shaman": "assets/art/portraits/enemy_shaman.webp",
+    "enemy_elite": "assets/art/portraits/enemy_elite.webp",
+    "enemy_boss": "assets/art/portraits/enemy_boss.webp"
+  },
+  "gallery": {
+    "units": [
+      {
+        "key": "unit_crossbow",
+        "name": "连弩手",
+        "variant": "整装",
+        "file": "assets/art/gallery/unit_crossbow_1.webp"
+      },
+      {
+        "key": "unit_crossbow",
+        "name": "连弩手",
+        "variant": "出阵",
+        "file": "assets/art/gallery/unit_crossbow_2.webp"
+      },
+      {
+        "key": "unit_crossbow",
+        "name": "连弩手",
+        "variant": "警戒",
+        "file": "assets/art/gallery/unit_crossbow_3.webp"
+      },
+      {
+        "key": "unit_crossbow",
+        "name": "连弩手",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/unit_crossbow_4.webp"
+      },
+      {
+        "key": "unit_catapult",
+        "name": "投石兵",
+        "variant": "整装",
+        "file": "assets/art/gallery/unit_catapult_1.webp"
+      },
+      {
+        "key": "unit_catapult",
+        "name": "投石兵",
+        "variant": "出阵",
+        "file": "assets/art/gallery/unit_catapult_2.webp"
+      },
+      {
+        "key": "unit_catapult",
+        "name": "投石兵",
+        "variant": "警戒",
+        "file": "assets/art/gallery/unit_catapult_3.webp"
+      },
+      {
+        "key": "unit_catapult",
+        "name": "投石兵",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/unit_catapult_4.webp"
+      },
+      {
+        "key": "unit_fire",
+        "name": "火油兵",
+        "variant": "整装",
+        "file": "assets/art/gallery/unit_fire_1.webp"
+      },
+      {
+        "key": "unit_fire",
+        "name": "火油兵",
+        "variant": "出阵",
+        "file": "assets/art/gallery/unit_fire_2.webp"
+      },
+      {
+        "key": "unit_fire",
+        "name": "火油兵",
+        "variant": "警戒",
+        "file": "assets/art/gallery/unit_fire_3.webp"
+      },
+      {
+        "key": "unit_fire",
+        "name": "火油兵",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/unit_fire_4.webp"
+      },
+      {
+        "key": "unit_heavy",
+        "name": "神臂弩",
+        "variant": "整装",
+        "file": "assets/art/gallery/unit_heavy_1.webp"
+      },
+      {
+        "key": "unit_heavy",
+        "name": "神臂弩",
+        "variant": "出阵",
+        "file": "assets/art/gallery/unit_heavy_2.webp"
+      },
+      {
+        "key": "unit_heavy",
+        "name": "神臂弩",
+        "variant": "警戒",
+        "file": "assets/art/gallery/unit_heavy_3.webp"
+      },
+      {
+        "key": "unit_heavy",
+        "name": "神臂弩",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/unit_heavy_4.webp"
+      },
+      {
+        "key": "unit_drummer",
+        "name": "战鼓手",
+        "variant": "整装",
+        "file": "assets/art/gallery/unit_drummer_1.webp"
+      },
+      {
+        "key": "unit_drummer",
+        "name": "战鼓手",
+        "variant": "出阵",
+        "file": "assets/art/gallery/unit_drummer_2.webp"
+      },
+      {
+        "key": "unit_drummer",
+        "name": "战鼓手",
+        "variant": "警戒",
+        "file": "assets/art/gallery/unit_drummer_3.webp"
+      },
+      {
+        "key": "unit_drummer",
+        "name": "战鼓手",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/unit_drummer_4.webp"
+      },
+      {
+        "key": "unit_crossbow",
+        "name": "连弩手",
+        "variant": "三阶觉醒",
+        "file": "assets/art/gallery/unit_crossbow_t3.webp"
+      },
+      {
+        "key": "unit_catapult",
+        "name": "投石兵",
+        "variant": "三阶觉醒",
+        "file": "assets/art/gallery/unit_catapult_t3.webp"
+      },
+      {
+        "key": "unit_fire",
+        "name": "火油兵",
+        "variant": "三阶觉醒",
+        "file": "assets/art/gallery/unit_fire_t3.webp"
+      },
+      {
+        "key": "unit_heavy",
+        "name": "神臂弩",
+        "variant": "三阶觉醒",
+        "file": "assets/art/gallery/unit_heavy_t3.webp"
+      },
+      {
+        "key": "unit_drummer",
+        "name": "战鼓手",
+        "variant": "三阶觉醒",
+        "file": "assets/art/gallery/unit_drummer_t3.webp"
+      }
+    ],
+    "enemies": [
+      {
+        "key": "enemy_light",
+        "name": "轻骑斥候",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_light_1.webp"
+      },
+      {
+        "key": "enemy_light",
+        "name": "轻骑斥候",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_light_2.webp"
+      },
+      {
+        "key": "enemy_light",
+        "name": "轻骑斥候",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_light_3.webp"
+      },
+      {
+        "key": "enemy_light",
+        "name": "轻骑斥候",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_light_4.webp"
+      },
+      {
+        "key": "enemy_shield",
+        "name": "铁盾骑兵",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_shield_1.webp"
+      },
+      {
+        "key": "enemy_shield",
+        "name": "铁盾骑兵",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_shield_2.webp"
+      },
+      {
+        "key": "enemy_shield",
+        "name": "铁盾骑兵",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_shield_3.webp"
+      },
+      {
+        "key": "enemy_shield",
+        "name": "铁盾骑兵",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_shield_4.webp"
+      },
+      {
+        "key": "enemy_archer",
+        "name": "弓骑手",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_archer_1.webp"
+      },
+      {
+        "key": "enemy_archer",
+        "name": "弓骑手",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_archer_2.webp"
+      },
+      {
+        "key": "enemy_archer",
+        "name": "弓骑手",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_archer_3.webp"
+      },
+      {
+        "key": "enemy_archer",
+        "name": "弓骑手",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_archer_4.webp"
+      },
+      {
+        "key": "enemy_ram",
+        "name": "攻城冲车",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_ram_1.webp"
+      },
+      {
+        "key": "enemy_ram",
+        "name": "攻城冲车",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_ram_2.webp"
+      },
+      {
+        "key": "enemy_ram",
+        "name": "攻城冲车",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_ram_3.webp"
+      },
+      {
+        "key": "enemy_ram",
+        "name": "攻城冲车",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_ram_4.webp"
+      },
+      {
+        "key": "enemy_shaman",
+        "name": "长生天萨满",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_shaman_1.webp"
+      },
+      {
+        "key": "enemy_shaman",
+        "name": "长生天萨满",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_shaman_2.webp"
+      },
+      {
+        "key": "enemy_shaman",
+        "name": "长生天萨满",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_shaman_3.webp"
+      },
+      {
+        "key": "enemy_shaman",
+        "name": "长生天萨满",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_shaman_4.webp"
+      },
+      {
+        "key": "enemy_elite",
+        "name": "怯薛重骑",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_elite_1.webp"
+      },
+      {
+        "key": "enemy_elite",
+        "name": "怯薛重骑",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_elite_2.webp"
+      },
+      {
+        "key": "enemy_elite",
+        "name": "怯薛重骑",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_elite_3.webp"
+      },
+      {
+        "key": "enemy_elite",
+        "name": "怯薛重骑",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_elite_4.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "整装",
+        "file": "assets/art/gallery/enemy_boss_1.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "出阵",
+        "file": "assets/art/gallery/enemy_boss_2.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "警戒",
+        "file": "assets/art/gallery/enemy_boss_3.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "欢庆",
+        "file": "assets/art/gallery/enemy_boss_4.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "登场",
+        "file": "assets/art/gallery/enemy_boss_phase_1.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "暴怒",
+        "file": "assets/art/gallery/enemy_boss_phase_2.webp"
+      },
+      {
+        "key": "enemy_boss",
+        "name": "蒙哥大汗",
+        "variant": "折鞭",
+        "file": "assets/art/gallery/enemy_boss_phase_3.webp"
+      }
+    ]
+  },
+  "models": [
+    {
+      "key": "maiya",
+      "name": "麦芽",
+      "role": "草原坐骑",
+      "desc": "青绿鞍垫配一枚黄铜小铃，走路时鬃毛和尾巴跟着摆动。",
+      "animation": "Trot",
+      "credit": "Blender",
+      "path": "assets/models/maiya.glb",
+      "preview": "assets/models/maiya.png"
+    },
+    {
+      "key": "ram",
+      "name": "卷角冲车",
+      "role": "攻城器械",
+      "desc": "四轮向前，金色羊首在木架中蓄力撞击。",
+      "animation": "Charge",
+      "credit": "Sculta",
+      "path": "assets/models/ram.glb",
+      "preview": "assets/models/ram.png"
+    },
+    {
+      "key": "drum",
+      "name": "小虎战鼓",
+      "role": "助威器械",
+      "desc": "两只鼓槌交替敲响朱漆战鼓。",
+      "animation": "Beat",
+      "credit": "Sculta",
+      "path": "assets/models/drum.glb",
+      "preview": "assets/models/drum.png"
+    },
+    {
+      "key": "gate",
+      "name": "钓鱼城城楼",
+      "role": "守土象征",
+      "desc": "城头的守字旗迎风展开，朱檐下两盏红灯守着山门。",
+      "animation": "FlagWave",
+      "credit": "Sculta",
+      "path": "assets/models/gate.glb",
+      "preview": "assets/models/gate.png"
+    },
+    {
+      "key": "crossbowman",
+      "name": "连弩手",
+      "role": "守军象征",
+      "desc": "小弩稳住双脚，举弩瞄准，松弦之后收回双手。",
+      "animation": "Shoot",
+      "credit": "Blender",
+      "path": "assets/models/crossbowman.glb",
+      "preview": "assets/models/crossbowman.png"
+    },
+    {
+      "key": "whip_flag",
+      "name": "上帝之鞭",
+      "role": "征服象征",
+      "desc": "黑金战旗带动骑兵加速，盘起的金鞭提醒守将留意军阵。",
+      "animation": "Wave",
+      "credit": "Sculta",
+      "path": "assets/models/whip_flag.glb",
+      "preview": "assets/models/whip_flag.png"
+    },
+    {
+      "key": "rider_light",
+      "name": "轻骑斥候",
+      "role": "草原轻骑",
+      "desc": "紫袍斥候俯身送出短矛，麦芽小跑时，他跟着马鞍一起起伏。",
+      "animation": "Attack",
+      "credit": "Blender",
+      "path": "assets/models/rider_light.glb",
+      "preview": "assets/models/rider_light.png"
+    },
+    {
+      "key": "heavy",
+      "name": "神臂弩",
+      "role": "守军重器",
+      "desc": "铁臂架起巨弩，弦响箭出，双肩稳稳接住后坐力。",
+      "animation": "Shoot",
+      "credit": "Blender",
+      "path": "assets/models/heavy.glb",
+      "preview": "assets/models/heavy.png"
+    },
+    {
+      "key": "fire",
+      "name": "火油兵",
+      "role": "守军火攻",
+      "desc": "火妞双手托起陶罐，朝山道抛出一道火光。",
+      "animation": "Throw",
+      "credit": "Blender",
+      "path": "assets/models/fire.glb",
+      "preview": "assets/models/fire.png"
+    },
+    {
+      "key": "catapult",
+      "name": "投石兵",
+      "role": "守军破阵",
+      "desc": "投石兵将礌石放进投篮，退手后，长臂把石弹抛向山道。",
+      "animation": "Shoot",
+      "credit": "Blender",
+      "path": "assets/models/catapult.glb",
+      "preview": "assets/models/catapult.png"
+    },
+    {
+      "key": "drummer",
+      "name": "战鼓手",
+      "role": "守军助威",
+      "desc": "两支鼓槌交替敲落，给城头的伙伴们打气。",
+      "animation": "Beat",
+      "credit": "Blender",
+      "path": "assets/models/drummer.glb",
+      "preview": "assets/models/drummer.png"
+    }
+  ],
+  "tierSprites": {
+    "unit_crossbow": "assets/art/sprites_tier3/unit_crossbow.webp",
+    "unit_catapult": "assets/art/sprites_tier3/unit_catapult.webp",
+    "unit_fire": "assets/art/sprites_tier3/unit_fire.webp",
+    "unit_heavy": "assets/art/sprites_tier3/unit_heavy.webp",
+    "unit_drummer": "assets/art/sprites_tier3/unit_drummer.webp"
+  },
+  "bossPhases": {
+    "enraged": "assets/art/sprites_boss/boss_phase_2.webp",
+    "defeated": "assets/art/sprites_boss/boss_phase_3.webp"
+  },
+  "emblems": [
+    {
+      "key": "city",
+      "name": "钓鱼城",
+      "symbol": "守土",
+      "desc": "城门守住，背后的山城才安全。",
+      "file": "assets/art/emblems/city.png"
+    },
+    {
+      "key": "whip",
+      "name": "上帝之鞭",
+      "symbol": "征服与压力",
+      "desc": "黑金旗扬起时，大汗会催动身边的骑兵。",
+      "file": "assets/art/emblems/whip.png"
+    },
+    {
+      "key": "crossbow",
+      "name": "连弩",
+      "symbol": "警觉与速度",
+      "desc": "双箭连发，先拦住疾行的轻骑。",
+      "file": "assets/art/emblems/crossbow.png"
+    },
+    {
+      "key": "catapult",
+      "name": "礌石",
+      "symbol": "地利与破阵",
+      "desc": "借山势抛出礌石，震散成群的敌军。",
+      "file": "assets/art/emblems/catapult.png"
+    },
+    {
+      "key": "fire",
+      "name": "火油",
+      "symbol": "烟火与灼烧",
+      "desc": "陶罐盛火，专克披着铁甲的冲车。",
+      "file": "assets/art/emblems/fire.png"
+    },
+    {
+      "key": "heavy",
+      "name": "神臂弩",
+      "symbol": "工艺与决心",
+      "desc": "重弩穿甲，瞄准大汗和亲卫。",
+      "file": "assets/art/emblems/heavy.png"
+    },
+    {
+      "key": "drum",
+      "name": "战鼓",
+      "symbol": "同心与号令",
+      "desc": "鼓点催阵，身边的守军一齐加速。",
+      "file": "assets/art/emblems/drum.png"
+    }
+  ]
+}

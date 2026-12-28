@@ -1,0 +1,242 @@
+{
+  "unit_crossbow_t3": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      60,
+      74,
+      1233,
+      1179
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 414518,
+    "pink": 0
+  },
+  "unit_catapult_t3": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      61,
+      79,
+      1199,
+      1176
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 586556,
+    "pink": 0
+  },
+  "unit_fire_t3": {
+    "source": [
+      1024,
+      1024
+    ],
+    "sourceBox": [
+      51,
+      34,
+      995,
+      986
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 486367,
+    "pink": 0
+  },
+  "unit_heavy_t3": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      29,
+      78,
+      1249,
+      1159
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 416973,
+    "pink": 0
+  },
+  "unit_drummer_t3": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      50,
+      45,
+      1194,
+      1205
+    ],
+    "size": 1024,
+    "empty": 44,
+    "opaque": 536399,
+    "pink": 0
+  },
+  "boss_phase_1": {
+    "source": [
+      1024,
+      1024
+    ],
+    "sourceBox": [
+      106,
+      33,
+      917,
+      985
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 466176,
+    "pink": 0
+  },
+  "boss_phase_2": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      58,
+      40,
+      1175,
+      1189
+    ],
+    "size": 1024,
+    "empty": 44,
+    "opaque": 595449,
+    "pink": 0
+  },
+  "boss_phase_3": {
+    "source": [
+      1254,
+      1254
+    ],
+    "sourceBox": [
+      71,
+      118,
+      1118,
+      1143
+    ],
+    "size": 1024,
+    "empty": 43,
+    "opaque": 482953,
+    "pink": 0
+  },
+  "city": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "whip": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "crossbow": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "catapult": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "fire": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "heavy": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  },
+  "drum": {
+    "source": [
+      512,
+      512
+    ],
+    "sourceBox": [
+      11,
+      11,
+      500,
+      500
+    ],
+    "size": 512,
+    "empty": 17,
+    "opaque": 178279,
+    "pink": 0
+  }
+}

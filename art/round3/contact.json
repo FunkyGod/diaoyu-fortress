@@ -1,0 +1,35 @@
+{
+  "rider_light": {
+    "Attack": {
+      "shaftClearance": 0.11685895017897278,
+      "tipRange": 0.6640217942318585
+    },
+    "Idle": {
+      "shaftClearance": 0.1529638380454436,
+      "tipRange": 0.04337034623688796
+    },
+    "Trot": {
+      "shaftClearance": 0.1483007960282972,
+      "tipRange": 0.0809437640063626
+    }
+  },
+  "drummer": {
+    "Beat": {
+      "drumGap": [
+        -2.0885740026344024e-8,
+        -1.646497438390071e-8
+      ]
+    },
+    "Idle": {
+      "drumGap": null
+    }
+  },
+  "heavy": {
+    "Idle": {
+      "gripError": 4.062661642740952e-16
+    },
+    "Shoot": {
+      "gripError": 0.0004305204409441749
+    }
+  }
+}

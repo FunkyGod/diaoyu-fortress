@@ -1,0 +1,51 @@
+[
+  {
+    "key": "city",
+    "name": "钓鱼城",
+    "symbol": "守土",
+    "desc": "城门守住，背后的山城才安全。",
+    "file": "assets/art/emblems/city.png"
+  },
+  {
+    "key": "whip",
+    "name": "上帝之鞭",
+    "symbol": "征服与压力",
+    "desc": "黑金旗扬起时，大汗会催动身边的骑兵。",
+    "file": "assets/art/emblems/whip.png"
+  },
+  {
+    "key": "crossbow",
+    "name": "连弩",
+    "symbol": "警觉与速度",
+    "desc": "双箭连发，先拦住疾行的轻骑。",
+    "file": "assets/art/emblems/crossbow.png"
+  },
+  {
+    "key": "catapult",
+    "name": "礌石",
+    "symbol": "地利与破阵",
+    "desc": "借山势抛出礌石，震散成群的敌军。",
+    "file": "assets/art/emblems/catapult.png"
+  },
+  {
+    "key": "fire",
+    "name": "火油",
+    "symbol": "烟火与灼烧",
+    "desc": "陶罐盛火，专克披着铁甲的冲车。",
+    "file": "assets/art/emblems/fire.png"
+  },
+  {
+    "key": "heavy",
+    "name": "神臂弩",
+    "symbol": "工艺与决心",
+    "desc": "重弩穿甲，瞄准大汗和亲卫。",
+    "file": "assets/art/emblems/heavy.png"
+  },
+  {
+    "key": "drum",
+    "name": "战鼓",
+    "symbol": "同心与号令",
+    "desc": "鼓点催阵，身边的守军一齐加速。",
+    "file": "assets/art/emblems/drum.png"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "diaoyu-fortress-td",
+  "version": "1.0.0",
+  "private": true,
+  "description": "钓鱼城·折鞭 —— 3 分钟竖屏 Q 版塔防",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e.mjs",
+    "audit": "node scripts/audit_layout.mjs",
+    "simulate": "vite-node scripts/simulate.ts",
+    "verify": "npm run test && npm run build && npm run test:e2e",
+    "verify:release": "node scripts/verify_release.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.180.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0"
+  }
+}

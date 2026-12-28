@@ -1,0 +1,503 @@
+[
+  {
+    "name": "menu",
+    "data": {
+      "title": {
+        "x": 69,
+        "y": 77,
+        "w": 252,
+        "h": 80,
+        "bottom": 157,
+        "right": 321,
+        "scrollW": 252,
+        "clientW": 252,
+        "scrollH": 82,
+        "clientH": 80
+      },
+      "subtitle": {
+        "x": 101,
+        "y": 169,
+        "w": 189,
+        "h": 24,
+        "bottom": 193,
+        "right": 290,
+        "scrollW": 189,
+        "clientW": 189,
+        "scrollH": 25,
+        "clientH": 24
+      },
+      "tag": {
+        "x": 92,
+        "y": 206,
+        "w": 207,
+        "h": 24,
+        "bottom": 230,
+        "right": 298,
+        "scrollW": 207,
+        "clientW": 207,
+        "scrollH": 24,
+        "clientH": 24
+      },
+      "hero": {
+        "x": 0,
+        "y": 51,
+        "w": 390,
+        "h": 613,
+        "bottom": 664,
+        "right": 390,
+        "scrollW": 390,
+        "clientW": 390,
+        "scrollH": 613,
+        "clientH": 613
+      },
+      "bottom": {
+        "x": 0,
+        "y": 664,
+        "w": 390,
+        "h": 180,
+        "bottom": 844,
+        "right": 390,
+        "scrollW": 390,
+        "clientW": 390,
+        "scrollH": 180,
+        "clientH": 180
+      },
+      "start": {
+        "x": 22,
+        "y": 664,
+        "w": 346,
+        "h": 58,
+        "bottom": 722,
+        "right": 368,
+        "scrollW": 342,
+        "clientW": 342,
+        "scrollH": 54,
+        "clientH": 54
+      },
+      "record": {
+        "x": 22,
+        "y": 788,
+        "w": 346,
+        "h": 16,
+        "bottom": 804,
+        "right": 368,
+        "scrollW": 346,
+        "clientW": 346,
+        "scrollH": 16,
+        "clientH": 16
+      },
+      "credit": {
+        "x": 22,
+        "y": 814,
+        "w": 346,
+        "h": 12,
+        "bottom": 826,
+        "right": 368,
+        "scrollW": 346,
+        "clientW": 346,
+        "scrollH": 12,
+        "clientH": 12
+      },
+      "era": {
+        "x": 15,
+        "y": 20,
+        "w": 182,
+        "h": 27,
+        "bottom": 47,
+        "right": 197,
+        "scrollW": 180,
+        "clientW": 180,
+        "scrollH": 25,
+        "clientH": 25
+      },
+      "seal": {
+        "x": 319,
+        "y": 63,
+        "w": 42,
+        "h": 42,
+        "bottom": 105,
+        "right": 361,
+        "scrollW": 34,
+        "clientW": 34,
+        "scrollH": 34,
+        "clientH": 34
+      }
+    }
+  },
+  {
+    "name": "unit-panel",
+    "data": {
+      "panel": {
+        "x": 0,
+        "y": 770,
+        "w": 390,
+        "h": 88,
+        "right": 390,
+        "bottom": 858,
+        "scrollW": 390,
+        "clientW": 390
+      },
+      "portrait": {
+        "x": 10,
+        "y": 784,
+        "w": 62,
+        "h": 62,
+        "right": 72,
+        "bottom": 846,
+        "scrollW": 58,
+        "clientW": 58
+      },
+      "info": {
+        "x": 80,
+        "y": 791,
+        "w": 196,
+        "h": 47,
+        "right": 276,
+        "bottom": 838,
+        "scrollW": 196,
+        "clientW": 196
+      },
+      "title": {
+        "x": 80,
+        "y": 791,
+        "w": 196,
+        "h": 16,
+        "right": 276,
+        "bottom": 807,
+        "scrollW": 196,
+        "clientW": 196
+      },
+      "stats": {
+        "text": "伤害 82 · 间隔 2.25s · 射程 168",
+        "scrollW": 196,
+        "clientW": 196,
+        "truncated": false
+      },
+      "desc": {
+        "text": "沉稳的大力士，操持神臂巨弩专射重甲与首领。三阶弩矢可贯穿两名敌人。",
+        "scrollW": 314,
+        "clientW": 196,
+        "truncated": true
+      },
+      "actions": {
+        "x": 284,
+        "y": 782,
+        "w": 96,
+        "h": 66,
+        "right": 380,
+        "bottom": 848,
+        "scrollW": 96,
+        "clientW": 96
+      },
+      "upgrade": {
+        "x": 284,
+        "y": 782,
+        "w": 96,
+        "h": 32,
+        "right": 380,
+        "bottom": 814,
+        "scrollW": 94,
+        "clientW": 94,
+        "text": "升级\n85"
+      },
+      "sell": {
+        "x": 284,
+        "y": 819,
+        "w": 62,
+        "h": 29,
+        "right": 346,
+        "bottom": 848,
+        "scrollW": 60,
+        "clientW": 60,
+        "text": "撤退 +75"
+      },
+      "close": {
+        "x": 351,
+        "y": 819,
+        "w": 29,
+        "h": 29,
+        "right": 380,
+        "bottom": 848,
+        "scrollW": 27,
+        "clientW": 27
+      }
+    }
+  },
+  {
+    "name": "hud",
+    "data": {
+      "left": {
+        "x": 10,
+        "y": 11,
+        "w": 126,
+        "h": 43,
+        "right": 136,
+        "bottom": 54
+      },
+      "center": {
+        "x": 153,
+        "y": 11,
+        "w": 98,
+        "h": 49,
+        "right": 251,
+        "bottom": 60
+      },
+      "timer": {
+        "x": 164,
+        "y": 12,
+        "w": 75,
+        "h": 27,
+        "right": 239,
+        "bottom": 39
+      },
+      "wavePill": {
+        "x": 182,
+        "y": 42,
+        "w": 40,
+        "h": 19,
+        "right": 221,
+        "bottom": 60
+      },
+      "right": {
+        "x": 267,
+        "y": 11,
+        "w": 113,
+        "h": 34,
+        "right": 380,
+        "bottom": 45
+      },
+      "coin": {
+        "x": 267,
+        "y": 11,
+        "w": 73,
+        "h": 34,
+        "right": 340,
+        "bottom": 45
+      },
+      "pause": {
+        "x": 346,
+        "y": 11,
+        "w": 34,
+        "h": 34,
+        "right": 380,
+        "bottom": 45
+      }
+    }
+  },
+  {
+    "name": "boss-hud",
+    "data": {
+      "boss": {
+        "x": 282,
+        "y": 47,
+        "w": 100,
+        "h": 34,
+        "right": 382,
+        "bottom": 81
+      },
+      "combo": {
+        "x": 289,
+        "y": 94,
+        "w": 90,
+        "h": 26,
+        "right": 379,
+        "bottom": 120
+      },
+      "banner": null,
+      "warcry": {
+        "x": 320,
+        "y": 687,
+        "w": 58,
+        "h": 58,
+        "right": 378,
+        "bottom": 745
+      },
+      "deck": {
+        "x": 0,
+        "y": 756,
+        "w": 390,
+        "h": 88,
+        "right": 390,
+        "bottom": 844
+      },
+      "bossComboOverlap": false,
+      "comboBannerOverlap": null,
+      "bossBannerOverlap": null,
+      "bossTimerOverlap": false,
+      "warcryDeckOverlap": false,
+      "name": "蒙哥 | 97%",
+      "wavePill": "第 8/8 波"
+    }
+  },
+  {
+    "name": "result",
+    "data": {
+      "card": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844,
+        "right": 390,
+        "bottom": 844,
+        "scrollH": 844,
+        "clientH": 844
+      },
+      "inner": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 844,
+        "right": 390,
+        "bottom": 844,
+        "scrollH": 844,
+        "clientH": 844
+      },
+      "headline": {
+        "x": 18,
+        "y": 51,
+        "w": 354,
+        "h": 45,
+        "right": 372,
+        "bottom": 96,
+        "scrollH": 45,
+        "clientH": 45
+      },
+      "stars": {
+        "x": 18,
+        "y": 106,
+        "w": 354,
+        "h": 42,
+        "right": 372,
+        "bottom": 148,
+        "scrollH": 42,
+        "clientH": 42
+      },
+      "sub": {
+        "x": 69,
+        "y": 154,
+        "w": 252,
+        "h": 41,
+        "right": 321,
+        "bottom": 194,
+        "scrollH": 41,
+        "clientH": 41
+      },
+      "ribbon": {
+        "x": 78,
+        "y": 206,
+        "w": 234,
+        "h": 32,
+        "right": 312,
+        "bottom": 238,
+        "scrollH": 30,
+        "clientH": 30
+      },
+      "stats": {
+        "x": 18,
+        "y": 252,
+        "w": 354,
+        "h": 173,
+        "right": 372,
+        "bottom": 425,
+        "scrollH": 173,
+        "clientH": 173
+      },
+      "actions": {
+        "x": 18,
+        "y": 716,
+        "w": 354,
+        "h": 110,
+        "right": 372,
+        "bottom": 826,
+        "scrollH": 110,
+        "clientH": 110
+      },
+      "retry": {
+        "x": 18,
+        "y": 724,
+        "w": 354,
+        "h": 52,
+        "right": 372,
+        "bottom": 776,
+        "scrollH": 48,
+        "clientH": 48
+      },
+      "home": {
+        "x": 18,
+        "y": 784,
+        "w": 173,
+        "h": 42,
+        "right": 191,
+        "bottom": 826,
+        "scrollH": 40,
+        "clientH": 40
+      },
+      "gallery": {
+        "x": 199,
+        "y": 784,
+        "w": 173,
+        "h": 42,
+        "right": 372,
+        "bottom": 826,
+        "scrollH": 40,
+        "clientH": 40
+      },
+      "cardScrollable": false,
+      "text": "战后军报 · 大捷 | 守城 2 分 41 秒 | 钓鱼城大捷 | 蒙哥大汗倒在了钓鱼城下，上帝之鞭就此折断！ | 钓鱼城仍屹立嘉陵江畔，守军士气大振。 | 击败蒙哥大汗 · 歼敌 83/83 · 零漏敌 | 城防剩余 | 20/ 20 | 击败敌军 | 83/ 83 | 守城用时 | 2 分 41 秒 | 升级守军 | 4次 | 最高连破 | ×14 | 擂鼓助威 | 4次 | 再守一城 | 返回主页 | 赏兵阁"
+    }
+  },
+  {
+    "name": "gallery-units",
+    "data": {
+      "count": 30,
+      "scrollH": 4734,
+      "clientH": 714,
+      "firstCard": {
+        "x": 17,
+        "y": 192,
+        "w": 173,
+        "h": 346
+      },
+      "descTrunc": [
+        false
+      ]
+    }
+  },
+  {
+    "name": "gallery-model",
+    "data": {
+      "stage": {
+        "x": 18,
+        "y": 179,
+        "w": 354,
+        "h": 248,
+        "bottom": 427
+      },
+      "canvas": {
+        "x": 18,
+        "y": 179,
+        "w": 354,
+        "h": 248,
+        "bottom": 427
+      },
+      "nav": {
+        "x": 19,
+        "y": 439,
+        "w": 352,
+        "h": 34,
+        "bottom": 473
+      },
+      "info": {
+        "x": 17,
+        "y": 570,
+        "w": 356,
+        "h": 139,
+        "bottom": 709
+      },
+      "contentScroll": {
+        "sh": 714,
+        "ch": 714
+      }
+    }
+  }
+]

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+publish/
+release/*.zip
+sculta-output/
+art_samples/
+.tmp/
+*.log
+*.pid
+.DS_Store
+Thumbs.db

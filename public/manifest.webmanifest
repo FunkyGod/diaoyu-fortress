@@ -1,0 +1,27 @@
+{
+  "name": "钓鱼城·折鞭 — 三分钟竖屏塔防",
+  "short_name": "钓鱼城",
+  "description": "1259 年，扮演钓鱼城守将，用三分钟 Q 版竖屏塔防挡住上帝之鞭。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0d282c",
+  "theme_color": "#153b3c",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

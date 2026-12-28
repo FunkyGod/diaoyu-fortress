@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#153b3c" />
+    <meta name="description" content="钓鱼城·折鞭：1259 年，扮演钓鱼城守将，用三分钟 Q 版竖屏塔防挡住上帝之鞭。" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <title>钓鱼城 · 折鞭 — 三分钟竖屏塔防</title>
+  </head>
+  <body>
+    <div id="viewport">
+      <div id="desktop-decor" aria-hidden="true">
+        <div class="decor-line">1259 · 合川 · 钓鱼城</div>
+        <div class="decor-title">上帝之鞭<br />折于此城</div>
+        <div class="decor-sub">三分钟竖屏 Q 版塔防</div>
+      </div>
+
+      <main id="stage" aria-label="钓鱼城塔防游戏">
+        <div id="game-root">
+          <canvas id="game-canvas" width="780" height="1688" aria-label="钓鱼城战场地图"></canvas>
+
+          <!-- ============ 战斗 HUD ============ -->
+          <header id="hud" class="hud hidden">
+            <div class="hud-left">
+              <div class="hud-label-row">
+                <span class="hud-ico gate-ico" id="gate-icon"></span>
+                <span class="hud-label">城防</span>
+                <b id="gate-hp" class="hud-strong">20</b>
+                <span class="hud-max">/ 20</span>
+              </div>
+              <div class="gate-track"><div id="gate-fill" class="gate-fill"></div></div>
+            </div>
+            <div class="hud-center">
+              <div id="timer" class="timer">03:00</div>
+              <div id="wave-pill" class="wave-pill">备战</div>
+            </div>
+            <div class="hud-right">
+              <div class="coin-pill">
+                <span class="hud-ico coin-ico" id="coin-icon"></span>
+                <b id="coin-count">180</b>
+              </div>
+              <button id="pause-btn" class="round-btn pause-btn" aria-label="暂停游戏"></button>
+            </div>
+          </header>
+
+          <div id="boss-bar" class="boss-bar hidden">
+            <div class="boss-title">
+              <span id="boss-tag">上帝之鞭</span>
+              <b id="boss-name">蒙哥</b>
+              <span id="boss-hp-pct">100%</span>
+              <span id="boss-hp-text">2000 / 2000</span>
+            </div>
+            <div class="boss-track"><div id="boss-fill" class="boss-fill"></div></div>
+          </div>
+
+          <div id="wave-banner" class="wave-banner hidden" aria-live="polite">
+            <div id="wave-kicker" class="wave-kicker">第 1 波</div>
+            <div id="wave-name" class="wave-name">轻骑试探</div>
+            <div id="wave-sub" class="wave-sub">蒙古轻骑沿山道摸上来了！</div>
+          </div>
+
+          <div id="combo-chip" class="combo-chip hidden">
+            <span class="combo-ico" id="combo-ico"></span>
+            <span>连破</span>
+            <b id="combo-count">×2</b>
+          </div>
+
+          <button id="warcry-btn" class="warcry-btn hidden" aria-label="擂鼓助威">
+            <span class="warcry-ring"></span>
+            <span id="warcry-icon" class="warcry-icon"></span>
+            <span id="warcry-label" class="warcry-label">擂鼓</span>
+            <span id="warcry-cd" class="warcry-cd hidden">27</span>
+          </button>
+
+          <div id="coach" class="coach hidden" role="status">
+            <div id="coach-text" class="coach-text"></div>
+            <button id="coach-close" class="coach-close" aria-label="关闭提示">知道了</button>
+          </div>
+
+          <div id="deck" class="deck hidden" role="toolbar" aria-label="守军卡牌"></div>
+          <section id="unit-panel" class="unit-panel hidden" aria-label="守军详情"></section>
+
+          <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+          <div id="drag-ghost" class="drag-ghost hidden" aria-hidden="true"></div>
+
+          <!-- ============ 加载页 ============ -->
+          <section id="screen-loading" class="screen loading-screen">
+            <div class="loading-inner">
+              <div class="brand-seal">守</div>
+              <h1 class="loading-title">钓鱼城</h1>
+              <p class="loading-sub">上帝之鞭 · 折于此城</p>
+              <div class="loading-track"><div id="loading-fill" class="loading-fill"></div></div>
+              <p id="loading-text" class="loading-text">正在点兵备战…</p>
+            </div>
+          </section>
+
+          <!-- ============ 主页 ============ -->
+          <section id="screen-menu" class="screen menu-screen hidden">
+            <img id="menu-bg" class="menu-bg hidden" alt="" />
+            <div class="menu-shade"></div>
+            <div class="menu-top">
+              <div class="menu-era">1259 · 重庆合川 · 钓鱼城</div>
+              <button id="menu-sound" class="round-btn menu-sound" aria-label="声音开关"></button>
+            </div>
+            <div class="menu-hero">
+              <div class="title-seal" aria-hidden="true">守</div>
+              <h1 class="menu-title">钓鱼城</h1>
+              <p class="menu-subtitle">上帝之鞭，折于此城</p>
+              <p class="menu-tag"><span>3 分钟</span><span>Q 版竖屏</span><span>守城塔防</span></p>
+            </div>
+            <div class="menu-bottom">
+              <button id="btn-start" class="btn btn-primary btn-hero">
+                <span id="btn-start-icon"></span>
+                <span>开始守城</span>
+              </button>
+              <div class="menu-row">
+                <button id="btn-gallery" class="btn btn-ghost"><span id="btn-gallery-icon"></span>赏兵阁</button>
+                <button id="btn-howto" class="btn btn-ghost"><span id="btn-howto-icon"></span>作战要诀</button>
+              </div>
+              <div id="menu-record" class="menu-record">初来钓鱼城，等你写下第一笔战功</div>
+              <div class="menu-credit">Q 版原画 × Sculta 3D 兵模 × 程序化战场</div>
+            </div>
+          </section>
+
+          <!-- ============ 作战要诀 ============ -->
+          <section id="screen-howto" class="screen sheet-screen hidden" aria-label="作战要诀">
+            <div class="sheet-head">
+              <div>
+                <p class="eyebrow">作战要诀</p>
+                <h2>三分钟守住钓鱼城</h2>
+              </div>
+              <button id="howto-close" class="round-btn sheet-close" aria-label="关闭作战要诀"></button>
+            </div>
+            <div id="howto-content" class="sheet-scroll"></div>
+          </section>
+
+          <!-- ============ 赏兵阁 ============ -->
+          <section id="screen-gallery" class="screen sheet-screen gallery-screen hidden" aria-label="赏兵阁">
+            <div class="sheet-head">
+              <div>
+                <p class="eyebrow">赏兵阁</p>
+                <h2>Q 版群像与 3D 兵模</h2>
+              </div>
+              <button id="gallery-close" class="round-btn sheet-close" aria-label="关闭赏兵阁"></button>
+            </div>
+            <div class="tabs" role="tablist" aria-label="赏兵阁分类">
+              <button class="tab active" data-tab="units" role="tab" aria-selected="true">守军</button>
+              <button class="tab" data-tab="enemies" role="tab" aria-selected="false">敌军</button>
+              <button class="tab" data-tab="models" role="tab" aria-selected="false">3D 兵模</button>
+              <button class="tab" data-tab="symbols" role="tab" aria-selected="false">象征</button>
+            </div>
+            <div id="gallery-content" class="sheet-scroll gallery-scroll"></div>
+          </section>
+
+          <!-- ============ 暂停 ============ -->
+          <div id="pause-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="暂停菜单">
+            <div class="modal-card pause-card">
+              <p class="eyebrow">暂歇片刻</p>
+              <h2 class="modal-title">战场暂停</h2>
+              <p class="modal-sub">敌军还在山道上等着，守将且喘口气。</p>
+              <button id="pause-resume" class="btn btn-primary btn-block">继续守城</button>
+              <div class="pause-grid">
+                <button id="pause-howto" class="btn btn-ghost btn-small">作战要诀</button>
+                <button id="pause-sound" class="btn btn-ghost btn-small">声音：开</button>
+                <button id="pause-restart" class="btn btn-ghost btn-small">重新开始</button>
+                <button id="pause-home" class="btn btn-ghost btn-small">返回主页</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ============ 结算 ============ -->
+          <div id="result-modal" class="modal result-modal hidden" role="dialog" aria-modal="true" aria-label="战斗结算">
+            <div id="result-card" class="result-card"></div>
+          </div>
+
+          <div id="fade-layer" class="fade-layer"></div>
+        </div>
+      </main>
+
+      <div id="rotate-hint" role="status" aria-live="polite">
+        <span class="rotate-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="2.5" width="10" height="19" rx="2.6" />
+            <path d="M10.5 18.4h3" />
+            <path d="M2.4 9.6a8.2 8.2 0 0 1 4.2-5.4" />
+            <path d="M2.2 4.8v5h5" />
+          </svg>
+        </span>
+        <b>请竖屏游玩</b>
+        <span>钓鱼城是三分钟竖屏守城战，转回竖屏就能继续守城。</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

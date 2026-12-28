@@ -1,0 +1,38 @@
+{
+  "Idle": {
+    "frames": 90,
+    "seconds": 3.0,
+    "ankle_error_m": 9.424321830774485e-08,
+    "sole_min_m": -1.2353062572856288e-08,
+    "contact_error_m": 9.293854219549758e-08,
+    "sliding_m_per_frame": 1.519626234052415e-07,
+    "seam_error": 3.0371239826529795e-17
+  },
+  "Walk": {
+    "frames": 30,
+    "seconds": 1.0,
+    "ankle_error_m": 1.2377834115800373e-07,
+    "sole_min_m": 2.3007393323837277e-08,
+    "contact_error_m": 6.767362492610118e-08,
+    "sliding_m_per_frame": 1.2731557704981462e-07,
+    "seam_error": 3.0371239826529795e-17
+  },
+  "Hello": {
+    "frames": 72,
+    "seconds": 2.4,
+    "ankle_error_m": 1.5269146510898468e-07,
+    "sole_min_m": -1.2353062572856288e-08,
+    "contact_error_m": 9.620189445058713e-08,
+    "sliding_m_per_frame": 1.2731557704981462e-07,
+    "seam_error": 3.0371239826529795e-17
+  },
+  "Trot": {
+    "frames": 16,
+    "seconds": 0.5333333333333333,
+    "ankle_error_m": 1.2377834115800373e-07,
+    "sole_min_m": -3.489851962967805e-08,
+    "contact_error_m": 7.686018932417937e-08,
+    "sliding_m_per_frame": 1.2377834115800373e-07,
+    "seam_error": 3.0371239826529795e-17
+  }
+}

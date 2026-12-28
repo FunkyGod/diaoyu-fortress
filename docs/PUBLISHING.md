@@ -23,8 +23,8 @@
 | 平台 | 真实状态 | 作品 ID / 版本 | 链接 | 产物 / 说明 |
 | --- | --- | --- | --- | --- |
 | TapTap Play（社区版） | ✅ 已上线（live） | game `u-wau8hk5wnx`，code `h48ppj`，快照 `2502e5e37b1811fd2d9e` | https://play.taptap.com/p/h48ppj-diaoyu-fortress | `publish/taptap-play/`（148 文件，23,678,469 B）；`check_game` ok、0 block、2 warn（无自动演示、localStorage 静态扫描；桥接层已提供 feedStore shim）；`publish_game(public:true)` 成功，`status=live` |
-| TapTap 开发者平台 | 🕒 已提审·审核中 | app `1224030`，版本 `V-20261228`（version_id / audit_id `1615393`） | 商店页 https://www.taptap.cn/app/1224030 （待上线）；资料页 https://developer.taptap.cn/v3/588792/app/1224030/store/update | H5 包 `publish/taptap-platform/diaoyu-fortress-h5.zip`（14,751,032 B，133 条目，sha256 `f7f04c6688a47f9d00ff81edc7f4af1f8a9f179100296d81c9b0f9c17216cd4e`；h5VersionId `1022625`、h5PackageId `400481`、artifactId `454385`）；`precheck-review` passed、blockers=[]；`submit-review --yes` 回执 `status=reviewing` |
-| 小红书小工具 | 🕒 已送审·审核中 | appId `6b31d182f739ae0015d53c2f`，version `1.0.0`，status `1`「审核中」，rejectReason 为空 | 预览/正式由小红书站内分发 | ZIP `publish/diaoyu-fortress-xhs-1.0.0.zip`（1,842,461 B，119 文件，md5 `0d822e184a1fee2778e0f629f4fab0aa`，sha256 `8aca67f15795bced0093839567d64075140b9e30e03d0fde6314964d72784316`）；`audit_artifact.py` 目录与 ZIP 均 PASS（0 warning）；按用户授权直接 `submit --confirm`（无需等待扫码确认） |
+| TapTap 开发者平台 | ✅ 已上线 | app `1224030`，版本 `V-20261228`（version_id / audit_id `1615393`） | 商店页 https://www.taptap.cn/app/1224030 （HTTP 200）；资料页 https://developer.taptap.cn/v3/588792/app/1224030/store/update | H5 包 `publish/taptap-platform/diaoyu-fortress-h5.zip`（14,751,032 B，133 条目，sha256 `f7f04c6688a47f9d00ff81edc7f4af1f8a9f179100296d81c9b0f9c17216cd4e`；h5VersionId `1022625`、h5PackageId `400481`、artifactId `454385`）；`precheck-review` passed、blockers=[]；`submit-review --yes` 回执 `status=reviewing` |
+| 小红书小工具 | ✅ 已发布 | appId `6b31d182f739ae0015d53c2f`，version `1.0.0`，status `2`「已发布」，rejectReason 为空 | 预览/正式由小红书站内分发 | ZIP `publish/diaoyu-fortress-xhs-1.0.0.zip`（1,842,461 B，119 文件，md5 `0d822e184a1fee2778e0f629f4fab0aa`，sha256 `8aca67f15795bced0093839567d64075140b9e30e03d0fde6314964d72784316`）；`audit_artifact.py` 目录与 ZIP 均 PASS（0 warning）；按用户授权直接 `submit --confirm`（无需等待扫码确认） |
 | 抖音小站 | ✅ 已投稿·审核中 | task_id `7724152949898939171`，app_id `ttaa10dcad3538c07221`，version `0.0.1` | 作品页 https://creator.douyin.com/doubridge/?task_id=7724152949898939171 | 工程 `publish/douyin/`；ZIP `publish/douyin/.douyin-interact-bridge-cli/douyin-interact-content.zip`（7,523,362 B，sha256 `2a508c7243dc97fecf0a1850cfa3a6f51fc6ce009e5b1b3751dbe0cfc9d5af6b`）；`check` 0 error / 9 warning；最终 ZIP 双 DPR 操作自检 6 步全部 passed + 独立详情冷启动 passed；首屏样式校验 stage 3；门户勾选协议并点击「发布到抖音」，CLI `status` 回读 `publish_status=2`「已投稿」、`published_at=2026-12-28T03:31:30.213Z` |
 | Cloudflare Pages | ✅ 已部署 | 项目 `diaoyu-fortress`，部署 `6f1e77b8`（commit `b69fe1f`） | https://diaoyu-fortress.funkygod.vip/ （自定义域已验证 HTTP 200）；默认域 `diaoyu-fortress.pages.dev` | 连接 GitHub `FunkyGod/diaoyu-fortress` `main` 自动构建（`npm run build` → `dist`，`NODE_VERSION=22`）；queued/initialize/clone/build/deploy 全部 success；无头 Chrome 实测标题、主页加载、1080 主视觉、11 件 3D 模型清单、0 控制台错误 / 0 资源 4xx/5xx |
 | GitHub 开源 | ✅ 已开源 | https://github.com/FunkyGod/diaoyu-fortress （MIT） | `main` 分支提交 `b69fe1f`（+ 本发布记录提交） | 已脱敏（无本机用户路径/邮箱/凭据；`.gitignore` 排除 `node_modules/`、`dist/`、`publish/`、`release/*.zip`、`sculta-output/`、`art_samples/`、日志）；含源码、素材、models、docs、测试、发布工具、适配源码与发布记录 |
@@ -148,3 +148,11 @@ douyin-interact-bridge-cli pack publish/douyin --json
 douyin-interact-bridge-cli preview publish/douyin/.douyin-interact-bridge-cli/douyin-interact-content.zip --json --no-open --port 0 --selftest-browser auto --actions publish/douyin-verify/actions.json --evidence publish/douyin-verify/actions-try
 douyin-interact-bridge-cli preview publish/douyin/.douyin-interact-bridge-cli/douyin-interact-content.zip --json --no-open --port 0 --selftest-browser auto --scene detail --evidence publish/douyin-verify/detail-final
 ```
+
+
+### 2026-12-28 18:00（北京时间）回查：TapTap 开发者平台与小红书均已上线
+
+- TapTap 开发者平台：`get-version` 回读 app `1224030` 版本 `V-20261228`（version_id `1615393`）`status=online`「已上线」，日志 `review_approved` + `published` 时间 1798434443（北京时间 2026-12-28 13:07:23）；商店页 https://www.taptap.cn/app/1224030 HTTP 200。
+- 小红书小工具：appId `6b31d182f739ae0015d53c2f` v1.0.0 `status=2`「已发布」，`rejectReason` 为空。
+- 抖音小站：task `7724152949898939171` 仍处理成功/已投稿（0.0.1）。
+- TapTap Play、Cloudflare Pages（diaoyu-fortress.funkygod.vip）、GitHub 均 HTTP 200。

@@ -170,3 +170,8 @@ douyin-interact-bridge-cli preview publish/douyin/.douyin-interact-bridge-cli/do
 - **线上现状（未上线，不得称有收益）**：当前线上仍是 `V-20261228`（`1615393`、h5 package `400481`、miniapp version `1022625`，对应关闭广告的旧包）；新广告包 `V-20261229` 审核中，尚未生效、尚无广告收益。`get-mini-app-info` 回读 `app_publish_status=online`、当前审核 `reviewing`，已上线版本 `V-20261228` 仍为旧资料。
 - **本地验证**：`npm test` 22/22 通过；`node scripts/verify_adapter.mjs .tmp/taptap-platform-stage/diaoyu-fortress taptap-platform` 在 390×844 / 320×568 全部 PASS（标题、点选部署、无溢出、0 错误/外部请求）；专项 Playwright 验证全部 PASS：无 SDK 点击友好降级且主线 180 军饷正常、完整观看传入 1065042/portrait 后下一局 280、每日一次刷新持久化、重新开局不重复发奖、提前取消不发奖、load/show/error 失败均不发奖不崩且主线正常。冻结发布包 `release/diaoyu-fortress-web.zip` 仍为 27,642,166 B / sha256 `e034981768a4e02b6d21901e2e858afa01c7a0504a17e1bab07a069d8f659bc2`；TapTap Play、小红书（含 ZIP）、抖音（含 ZIP）产物未改动且扫描无广告代码。
 - **复现/检查命令**：`node scripts/build_taptap_platform.mjs`；`taptap-cli development integrate ads --check --app-id 1224030 --dev-id 588792`；`taptap-cli app get-module --dev-id 588792 --app-id 1224030 --data '{"module_id":"package"}'`；`taptap-cli app list-versions --dev-id 588792 --app-id 1224030`。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《钓鱼城·折鞭》TapTap 开发者平台 V-20261229（audit 1639251，含激励视频广告）已上线；TapTap Play/Cloudflare/GitHub 正常；小红书已发布；抖音仍已投稿。

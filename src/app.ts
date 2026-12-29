@@ -176,6 +176,11 @@ export class GameApp {
   private waveBannerSeq = 0;
   private waveBannerTimer: number | null = null;
   private resultTimer: number | null = null;
+  private bonusController: {
+    updateMenu(): void;
+    consumePendingBonus(): number;
+    debugState(): Record<string, unknown>;
+  } | null = null;
   private pendingResult: GameEvent | null = null;
   private comboPopTimer: number | null = null;
   private coinAnimTimer: number | null = null;
@@ -202,6 +207,25 @@ export class GameApp {
     this.injectStaticIcons();
     this.setupMenuCast();
     this.bindUi();
+    if (__TAPTAP_ADS__) {
+      void import('./taptapAds')
+        .then(({ installDailyBonusEntry }) => {
+          const menuBottom = this.els.btnStart.parentElement;
+          if (!menuBottom) return;
+          this.bonusController = installDailyBonusEntry({
+            menuBottom,
+            anchor: this.els.menuRecord,
+            iconCoin: icon('coin'),
+            toast: (text, kind, duration) => this.toast(text, kind, duration),
+            uiSound: (kind) => this.audio.playUi(kind),
+            unlockAudio: () => this.audio.unlock(),
+          });
+          if (this.mode === 'menu') this.bonusController.updateMenu();
+        })
+        .catch(() => {
+          /* 额外奖励入口加载失败不影响游戏 */
+        });
+    }
     this.updateScale();
     window.addEventListener('resize', () => this.updateScale(), { passive: true });
     window.addEventListener('orientationchange', () => setTimeout(() => this.updateScale(), 80));
@@ -243,6 +267,7 @@ export class GameApp {
     this.hideAllSheetsAndModals();
     this.resetWaveToast(true);
     this.mode = 'menu';
+    this.bonusController?.updateMenu();
     this.engine.reset();
     this.renderer.resetEffects();
     this.els.hud.classList.add('hidden');
@@ -585,6 +610,12 @@ export class GameApp {
     this.els.resultModal.classList.add('hidden');
     this.els.coach.classList.add('hidden');
     this.els.resultCard.innerHTML = '';
+
+    const bonus = this.bonusController?.consumePendingBonus() ?? 0;
+    if (bonus > 0) {
+      this.engine.coins += bonus;
+      this.toast(`开局额外军饷 +${bonus} 已到账`, 'good', 1800);
+    }
 
     this.resetHudCache();
     this.hudCache.coins = -1;
@@ -2076,6 +2107,7 @@ export class GameApp {
       hoverPad: this.hoverPad,
       tutorialSeen: this.tutorialSeen,
       coachState: this.coachState,
+      ...(this.bonusController?.debugState() ?? {}),
       bossHp: boss ? boss.hp : null,
       bossDist: boss ? boss.dist : null,
       bossEnraged: boss ? boss.enraged : null,

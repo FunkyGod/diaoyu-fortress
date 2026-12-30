@@ -13,7 +13,8 @@
     "audit": "node scripts/audit_layout.mjs",
     "simulate": "vite-node scripts/simulate.ts",
     "verify": "npm run test && npm run build && npm run test:e2e",
-    "verify:release": "node scripts/verify_release.mjs"
+    "verify:release": "node scripts/verify_release.mjs",
+    "postbuild": "node scripts/adsense-site.mjs"
   },
   "dependencies": {
     "three": "^0.180.0"
